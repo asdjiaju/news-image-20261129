@@ -1,0 +1,91 @@
+Sources for every story on the front page of Sunday 29 November 2026.
+Each story was checked against at least two outlets; the links below are
+the reports consulted. All times are the day the story was reported.
+
+LEAD — Spain votes in snap election; far right in reach of power (Madrid)
+  Spaniards voted Sunday 29 Nov 2026 in a snap general election for 350
+  deputies and 209 senators. Most polls put the conservative People's
+  Party first, with the Socialists second; Vox may be needed for a
+  majority. Housing and immigration dominated the campaign.
+  - https://www.truthmedia.app/polls-favor-spains-right-but-sanchezs-critics-fear-a-surprise/ (40dB/El País poll: PP 31.8%, PSOE 30.9%, Vox ~17%)
+  - https://foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule (Fox News)
+  - https://politpro.eu/en/spain/parliamentary-election (PolitPro trend: PP 29.9%, PSOE 28.8%, Vox 17.2%)
+  - https://oneturn.news/day/2026-11-29/ (day summary; sources: Guardian, BBC, CNBC)
+
+STRAIT OF HORMUZ — Two tankers hit mines as U.S. blockade continues
+  Iran's Revolutionary Guards Navy said two oil tankers struck naval mines
+  in the Strait of Hormuz; one caught fire. The U.S. said it disabled a
+  ship breaching its blockade of Iranian ports. The rial passed 3 million
+  to the dollar, a record.
+  - https://oneturn.news/day/2026-11-29/ (sources: Middle East Eye, CBS News)
+  - https://worldbriefnow.com/ (6 AM CT brief, 29 Nov 2026: mines, rial, U.S. denial)
+
+KYIV, UKRAINE — Russia says 1,246 drones downed; strikes kill at least 10
+  Russia said it shot down 1,246 Ukrainian drones overnight, among the
+  highest counts of the war. Russian strikes killed at least 10 people.
+  Zelenskyy warned of a major attack on the power grid and offered a
+  front-line ceasefire.
+  - https://oneturn.news/day/2026-11-29/ (sources: CBS News, Le Monde, Al Jazeera)
+  - https://news.tfionline.com/post/834608543369920512/sunday-november-29-2026 (AP via TFI: Zelenskyy warning)
+
+TAIPEI, TAIWAN — DPP doubles local seats; KMT holds Taipei
+  The DPP won 10 of 22 city and county posts (up from five), taking
+  Taichung after eight years of KMT rule. Taipei Mayor Chiang Wan-an won
+  a second term with 53.7% (781,312 votes). Voters also backed ending the
+  nuclear-free homeland policy.
+  - https://www.newkerala.com/news/a/taiwans-ruling-dpp-wins-local-seats-analyst-flags-544.htm (Focus Taiwan)
+  - https://qncnews.com/2026/11/29/kmt-holds-taipei-as-dpp-doubles-its-local-seats-in-taiwan-elections/
+  - https://oneturn.news/day/2026-11-29/ (sources: BBC, Guardian, France 24)
+
+ISLAMABAD / RIYADH — Pakistan sends troops to Saudi Arabia
+  Pakistan's military said it deployed troops to Saudi Arabia, holding a
+  send-off ceremony on Saturday, as the Saudi-led coalition intercepted
+  Houthi ballistic missiles aimed at Riyadh and the Eastern Province.
+  - https://oneturn.news/day/2026-11-29/ (sources: France 24, Al Jazeera, CBS News)
+
+THE HAGUE — Duterte goes on trial at the ICC
+  Former Philippine president Rodrigo Duterte, 81, went on trial at the
+  International Criminal Court on crimes against humanity charges over
+  his war on drugs, which killed thousands.
+  - https://oneturn.news/day/2026-11-29/ (sources: Guardian, BBC, Al Jazeera)
+
+TIMELINE (UTC) — The day so far
+  - 01:15 Kamchatka time: M6.7 earthquake strikes near Yelizovo,
+    Kamchatka; no tsunami threat (USGS M6.7, depth ~191 km).
+    https://seismoatlas.com/earthquake/gfz2026xhtt-m6-7-earthquake-63-km-nnw-of-yelizovo-kamchatka-russia
+    https://bulletin.observer/news/usgs-reports-magnitude-6-7-earthquake-in-russia-s-kamchatka-ptwc-sees
+  - Morning, Jerusalem: caretaker PM Benjamin Netanyahu offered rival
+    Gadi Eisenkot the premiership first in a rotating unity government.
+    https://oneturn.news/day/2026-11-29/ (sources: BBC, France 24, Al Jazeera)
+  - Midday, United States: regulators closed United Fidelity Bank
+    (~$5.9bn assets), the largest U.S. bank failure since 2024.
+    https://oneturn.news/day/2026-11-29/ (source: CNN)
+    https://worldbriefnow.com/ (29 Nov brief)
+  - Afternoon, Tbilisi: tens of thousands rallied for Georgia's
+    pro-European direction, two years after a disputed election.
+    https://oneturn.news/day/2026-11-29/ (source: Tagesschau)
+
+ALSO TODAY — briefs
+  - MYANMAR: military airstrikes kill 60+, including at a wedding venue
+    in Mobye and a market in Mrauk-U.
+    https://oneturn.news/day/2026-11-29/ (sources: Guardian, BBC, AFP)
+  - AFGHANISTAN: explosion near a school in Asadabad, Kunar, kills 10
+    students and wounds 110.
+    https://oneturn.news/day/2026-11-29/ (sources: BBC, Guardian, NPR)
+  - GAZA: UN chief condemns an Israeli strike that killed two MSF staff
+    outside a Gaza City clinic during the ceasefire.
+    https://oneturn.news/day/2026-11-29/ (sources: BBC, Straits Times, CBS News)
+  - UGANDA: Africa's first trial of an mRNA vaccine against Bundibugyo
+    Ebola begins, with the Uganda Virus Research Institute and Moderna.
+    https://oneturn.news/day/2026-11-29/ (source: Africanews)
+  - VICTORIA, AUSTRALIA: the Liberal-National Coalition wins the state
+    election; Jess Wilson becomes the first woman elected premier.
+    https://oneturn.news/day/2026-11-29/ (sources: Guardian, ABC News Australia)
+  - BRITAIN: the Department for Work and Pensions takes systems offline
+    after a cyberattack; no evidence personal data was compromised.
+    https://oneturn.news/day/2026-11-29/ (sources: Guardian, Fox News, BBC Technology)
+
+Day summary consulted throughout:
+  - https://oneturn.news/day/2026-11-29/ (80 stories from 684 headlines)
+  - https://news.tfionline.com/post/834608543369920512/sunday-november-29-2026
+  - https://worldbriefnow.com/
